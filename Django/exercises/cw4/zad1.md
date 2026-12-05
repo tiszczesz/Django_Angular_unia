@@ -1,0 +1,1 @@
+napisz funkcję zwracającą słownik z liczbą zanaków,liter,samogłosek,cyfr
