@@ -14,9 +14,24 @@ def LinesFromFile(filename):
         return wiersze
 
 def MyStat(data):
-       return {"chars":0}
+       charsCount = 0
+       vowels = "aeiouy"
+       alpha = 0
+       vowelsCount = 0
+       for line in data:
+            for c in line:
+                  if c.lower() in vowels:
+                     vowelsCount += 1   
+                  if c.isalpha():
+                    alpha += 1          
+            charsCount = len(line)+charsCount
+       return {
+                "chars":charsCount,
+                "alpha":alpha,
+                "vowels":vowelsCount
+                }
 
 #print(cw1_txt_search("dd"))
-data = LinesFromFile("data.txt")
+data = LinesFromFile("test.txt")
 print(MyStat(data))
 #print(LinesFromFile("data.txt"))
