@@ -23,6 +23,10 @@ def saveToFile(filename,content):
     with open(filename,'w',encoding='utf-8') as file:
         file.write(content)
 
+def booksToJson(filename,books):
+    data_books = [b.bookToJson() for b in books]
+    jsonData = json.dumps(data_books,indent=4)
+    saveToFile(filename,jsonData)
 
 booksContent = loadFromFile("books.json")
 data_books = [item for item in json.loads(booksContent)]
@@ -36,3 +40,4 @@ if choice.lower()=='t':
     booksList.append(b)
 
 [print(b) for b in booksList]
+booksToJson("books2.json",booksList)

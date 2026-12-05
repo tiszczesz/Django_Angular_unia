@@ -1,0 +1,79 @@
+[
+    {
+        "id": 1,
+        "title": "Lalka",
+        "author": "Boles\u0142aw Prus",
+        "year": 1890,
+        "price": 29.99
+    },
+    {
+        "id": 2,
+        "title": "Quo vadis",
+        "author": "Henryk Sienkiewicz",
+        "year": 1896,
+        "price": 34.5
+    },
+    {
+        "id": 3,
+        "title": "Ferdydurke",
+        "author": "Witold Gombrowicz",
+        "year": 1937,
+        "price": 27.9
+    },
+    {
+        "id": 4,
+        "title": "Solaris",
+        "author": "Stanis\u0142aw Lem",
+        "year": 1961,
+        "price": 32.0
+    },
+    {
+        "id": 5,
+        "title": "Cudzoziemka",
+        "author": "Maria Kuncewiczowa",
+        "year": 1936,
+        "price": 24.99
+    },
+    {
+        "id": 6,
+        "title": "Zbrodnia i kara",
+        "author": "Fiodor Dostojewski",
+        "year": 1866,
+        "price": 36.9
+    },
+    {
+        "id": 7,
+        "title": "Ma\u0142y Ksi\u0105\u017c\u0119",
+        "author": "Antoine de Saint-Exup\u00e9ry",
+        "year": 1943,
+        "price": 19.99
+    },
+    {
+        "id": 8,
+        "title": "Rok 1984",
+        "author": "George Orwell",
+        "year": 1949,
+        "price": 31.5
+    },
+    {
+        "id": 9,
+        "title": " Hobbit",
+        "author": "J.R.R. Tolkien",
+        "year": 1937,
+        "price": 39.9
+    },
+    {
+        "id": 10,
+        "title": "Duma i uprzedzenie",
+        "author": "Jane Austen",
+        "year": 1813,
+        "price": 28.0
+    },
+    {
+        "id": 11,
+        "title": "Robbb",
+        "author": "Rymon",
+        "year": 2022,
+        "price": 12.99
+    }
+]
