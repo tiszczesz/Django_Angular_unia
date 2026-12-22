@@ -1,5 +1,14 @@
 <h1>Nagłówek komponentu App</h1>
-<p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Recusandae alias enim, id aut itaque dolores similique ratione in natus inventore eaque qui dolor, fuga esse ex odit atque veniam beatae!</p>
+<p>
+  Lorem ipsum, dolor sit amet consectetur adipisicing elit. Recusandae alias enim, id aut itaque
+  dolores similique ratione in natus inventore eaque qui dolor, fuga esse ex odit atque veniam
+  beatae!
+</p>
 <p>ala ma kota</p>
-<app-first style="color: green; background-color:yellow; display: block;padding: 10px;" />
-<app-circle/>
+<app-first style="color: green; background-color: yellow; display: block; padding: 10px" />
+<div style="display: flex">
+  @for (color of colors; track $index) {
+    <app-circle color="{{ color }}" />
+    <app-circle [color]="color" />
+  }
+</div>

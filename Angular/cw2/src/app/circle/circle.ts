@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, input } from '@angular/core';
 
 @Component({
   imports: [],
@@ -6,4 +6,6 @@ import { Component } from '@angular/core';
   styleUrl: './circle.css',
   templateUrl: './circle.html',
 })
-export class Circle {}
+export class Circle {
+  color = input<string>()
+}
