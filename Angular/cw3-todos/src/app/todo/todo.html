@@ -1,1 +1,4 @@
-<p>todo works!</p>
+<section style="display: flex;gap: 20px;" class="item" [style.background]="todoElem()?.isdone ? 'green':'red'">
+    <div>{{todoElem()?.content}}</div>
+    <div>{{todoElem()?.rDate?.toLocaleDateString()}}</div>
+</section>

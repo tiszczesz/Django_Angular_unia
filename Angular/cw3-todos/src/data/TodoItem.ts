@@ -1,4 +1,4 @@
-export type Todo = {
+export type TodoItem = {
   id: number;
   content: string;
   isdone: boolean;

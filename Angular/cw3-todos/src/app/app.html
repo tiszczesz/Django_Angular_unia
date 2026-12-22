@@ -1,0 +1,6 @@
+<h1>Lista zadań do zrobienia</h1>
+<ol style="list-style: none; margin-bottom: 10px;">
+  @for (item of todoList(); track item.id) {
+    <li><app-todo [todoElem]="item"/></li>
+  }
+</ol>

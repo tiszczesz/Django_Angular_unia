@@ -1,4 +1,5 @@
-import { Component } from '@angular/core';
+import { Component, input } from '@angular/core';
+import { TodoItem } from '../../data/TodoItem';
 
 @Component({
   imports: [],
@@ -6,4 +7,6 @@ import { Component } from '@angular/core';
   styleUrl: './todo.css',
   templateUrl: './todo.html',
 })
-export class Todo {}
+export class Todo {
+  todoElem = input<TodoItem>()
+}
